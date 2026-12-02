@@ -1,0 +1,17 @@
+# Secrets et configurations locales
+.env
+.env.*
+*.pem
+*.key
+id_rsa
+id_ed25519
+flows_cred.json
+secrets.json
+
+# Dépendances / fichiers générés
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+build/
+dist/
