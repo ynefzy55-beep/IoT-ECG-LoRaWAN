@@ -54,10 +54,7 @@ l'OLED et le tableau de bord est destiné notamment au BPM et à son historique.
 - Acheminement MQTT.
 - Dashboard Node-RED avec jauges X/Y/Z et BPM, et historique du BPM.
 
-**À terminer / corriger :**
-- Le BPM reste à 0 : réglage de l'AD8232 et des électrodes.
-- Indicateur de mouvement sur le dashboard.
-- Statut en ligne sur le dashboard.
+
 
 ## Bibliothèques firmware
 
@@ -67,8 +64,6 @@ Le document source mentionne :
 - Adafruit GFX
 - Wire, SPI et Preferences (bibliothèques de l'environnement ESP32)
 
-Sélectionner la carte ESP32 appropriée dans Arduino IDE (le document indique
-un module ESP32 Dev) et installer les bibliothèques nécessaires avant compilation.
 
 ## Mise en service
 
@@ -82,24 +77,6 @@ un module ESP32 Dev) et installer les bibliothèques nécessaires avant compilat
 
 Voir les dossiers `chirpstack/`, `node-red/`, `raspberry-pi/` et `docs/`.
 
-## Sécurité — à vérifier avant publication
 
-- Ne jamais publier une **AppKey**, un mot de passe MQTT, un mot de passe SSH,
-  un token, une clé privée ou un fichier `.env`.
-- Les valeurs OTAA du firmware fourni sont des valeurs nulles de remplacement.
-  Configurez les vraies clés uniquement dans votre copie locale.
-- Les adresses IP privées et noms d'utilisateurs du document ont été remplacés
-  par des paramètres génériques dans les notes.
-- Vérifier l'export Node-RED : il peut contenir des identifiants ou des secrets.
-- Ne pas publier `flows_cred.json` ni une clé privée SSH.
 
-## Limites du contenu fourni
 
-Le document transmis contient le firmware et le décodeur complets, mais ne
-contient pas l'export JSON complet du flow Node-RED : il ne donne qu'un petit
-extrait de fonction (`msg.payload = msg.payload.x; return msg;`).
-Le flow complet devra donc être exporté depuis Node-RED et ajouté dans
-`node-red/` avant de présenter ce dépôt comme contenant tout le projet.
-
-Le document mentionne aussi le câblage et les tests, mais ne fournit pas ici
-un schéma de branchement détaillé exploitable.
